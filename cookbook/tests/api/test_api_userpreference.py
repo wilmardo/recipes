@@ -35,7 +35,7 @@ def test_preference_list(u1_s1, u2_s1, u1_s2):
 
 
 @pytest.mark.parametrize("arg", [
-    ['a_u', 403],
+    ['a_u', 401],
     ['g1_s1', 404],
     ['u1_s1', 200],
     ['a1_s1', 404],
